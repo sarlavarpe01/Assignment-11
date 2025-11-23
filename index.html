@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+    <title>Cards</title>
+    <style>
+        body {
+            background-color: rgb(232, 239, 239);
+        }
+
+        .container {
+            display: flex;
+            justify-content: space-between;
+            background-color: rgb(232, 239, 239);
+            flex-wrap: wrap;
+
+        }
+
+        .item {
+            height: 400px;
+            width: 350px;
+            margin: 10px;
+            border-radius: 10px;
+            border: 1px solid rgb(242, 216, 216);
+            background-color: white;
+        }
+
+        .item:hover {
+            border: 1px solid rgb(242, 216, 216);
+        }
+
+        .main-img {
+            border-radius: 10px 10px 0px 0px;
+            margin-bottom: 5px;
+
+        }
+
+        .heading {
+            font-size: 20px;
+            font-weight: 600;
+
+
+        }
+
+        .sub-container {
+            padding-left: 10px;
+            padding-right: 10px;
+        }
+
+        .course-name {
+            background-color: rgb(212, 245, 245);
+            padding: 4px;
+            border-radius: 4px;
+        }
+
+        .description {
+            font-size: 14px;
+            color: grey;
+        }
+
+        .text-stack {
+            margin: 2px;
+        }
+
+        .tech {
+            background-color: rgb(225, 217, 217);
+            padding: 4px 20px;
+            border-radius: 20px;
+            margin-right: 10px;
+            font-size: 14px;
+            border: 1px solid lightgrey;
+        }
+
+        .project-duration {
+            display: flex;
+            justify-content: space-between;
+            margin-top: 10px;
+        }
+
+        .project-duration-info {
+            font-size: 15px;
+
+        }
+
+        .user-img {
+            border-radius: 50%;
+            margin-right: 5px;
+        }
+
+        .project-duration-sub-info {
+            display: flex;
+            align-items: center;
+        }
+        .calender-img{
+            margin-right: 5px;
+        }
+        .hr-line{
+            margin: 10px 0px;
+           border: rgb(231, 217, 217) 0.5px solid;
+        }
+        .additional{
+            display: flex;
+            justify-content:space-between;
+        }
+        .additional-info{
+            display: flex;
+            align-items:center;
+           gap: 6px;
+        }
+        .seemore-info{
+            color:rgb(104, 204, 238);
+           font-size: 16px;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <div class="item">
+            <img src="./images/info-img.png" width="350px" class="main-img" />
+            <div class="sub-container">
+                <span class="heading">InfoTech Shop</span>
+                <br /><br />
+
+                <span class="course-name"> Internship Cohort Program 6.0</span>
+                <p class="description">This project serves as the foundation for an e-commerce website specializing in
+                    the sale of
+                    electronic gadgets. With...</p>
+                <div class="text-stack">
+                    <span class="tech">HTML</span>
+                    <span class="tech">CSS</span>
+                    <span class="tech">Github</span>
+                </div>
+
+                <div class="project-duration">
+                   <div class="project-duration-sub-info">
+                    <img src="./images/calendar.svg" height="15px" class="calender-img"/>
+                    <span class="project-duration-info">Apr 2024-Apr 2024</span>
+                   </div>
+                    
+
+                    <div class=" project-duration-sub-info">
+                        <img src="./images/pinki mam.jpg" height="15px" class="user-img" />
+                        <span class="project-duration-info">Vaibhavi Hole</span>
+                    </div>
+
+                </div>
+                <hr class="hr-line">
+                <div class="additional">
+                    <div class="additional-info">
+                    <img src="./images/clap-img.svg" height="20px" style="margin-right: 5px;"/>
+                    <span style="margin-right: 5px;">123</span>
+                    <img src="./images/comment-img.svg" height="25px"  style="margin-right: 5px;"/>
+                    <span  style="margin-right: 10px;">4</span>
+                    <img src="./images/share-logo-img.svg" height="20px"  style="margin-right: 10px;"/>
+                    </div>
+
+                    <div class="seemore-info">
+                     See more ->
+                    </div>
+                </div>
+
+
+            </div>
+
+        </div>
+
+
+        <div class="item">
+            <img src="./images/spaceship-img.png" width="350" class="main-img" />
+            <div class="sub-container">
+                <span class="heading">Spaceship</span>
+                <br><br />
+
+                <span class="course-name">Internship Cohort Program 3.0</span>
+                <p class="description">Spaceship is a mini Wikipedia 📖 for computer science students, created by
+                    RoadToCode.</p>
+                <div class="text-stack">
+                    <span class="tech">HTML</span>
+                    <span class="tech">CSS</span>
+                    <span class="tech">JAVASCIPT</span>
+                </div>
+                 <div class="project-duration">
+                   <div class="project-duration-sub-info">
+                    <img src="./images/calendar.svg" height="15px" class="calender-img"/>
+                    <span class="project-duration-info">Jan 2023-May 2025</span>
+                   </div>
+                    
+
+                    <div class=" project-duration-sub-info">
+                        <img src="./images/suraj-sir-img.webp" height="15px" class="user-img" />
+                        <span class="project-duration-info">Suraj Shinde</span>
+                    </div>
+
+                </div>
+                <hr class="hr-line">
+                <div class="additional">
+                    <div class="additional-info">
+                    <img src="./images/clap-img.svg" height="20px" style="margin-right: 5px;"/>
+                    <span style="margin-right: 5px;">123</span>
+                    <img src="./images/comment-img.svg" height="25px"  style="margin-right: 5px;"/>
+                    <span  style="margin-right: 10px;">4</span>
+                    <img src="./images/share-logo-img.svg" height="20px"  style="margin-right: 10px;"/>
+                    </div>
+
+                    <div class="seemore-info">
+                     See more ->
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="item">
+            <img src="./images/rtc-main-img.png" width="350px" class="main-img" />
+            <div class="sub-container">
+                <span class="heading">Road to code</span>
+                <br><br />
+
+                <span class="course-name">Internship Cohort Program 6.0</span>
+                <p class="description">"Road to Code" can refer to the educational journey of learning to code </p>
+                <div class="text-stack">
+                    <span class="tech">HTML</span>
+                    <span class="tech">React</span>
+                    <span class="tech">Node.js</span>
+                </div>
+                 <div class="project-duration">
+                   <div class="project-duration-sub-info">
+                    <img src="./images/calendar.svg" height="15px" class="calender-img"/>
+                    <span class="project-duration-info">Apr 2022-Apr 2023</span>
+                   </div>
+                    
+
+                    <div class=" project-duration-sub-info">
+                        <img src="./images/vaishanavi-mam-img.webp" height="15px" class="user-img" />
+                        <span class="project-duration-info">Vaishnavi Hole</span>
+                    </div>
+
+                </div>
+                <hr class="hr-line">
+                <div class="additional">
+                    <div class="additional-info">
+                    <img src="./images/clap-img.svg" height="20px" style="margin-right: 5px;"/>
+                    <span style="margin-right: 5px;">123</span>
+                    <img src="./images/comment-img.svg" height="25px"  style="margin-right: 5px;"/>
+                    <span  style="margin-right: 10px;">4</span>
+                    <img src="./images/share-logo-img.svg" height="20px"  style="margin-right: 10px;"/>
+                    </div>
+
+                    <div class="seemore-info">
+                     See more ->
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="item">
+            <img src="./images/full-stack-img.jpg" width="350px" class="main-img" />
+            <div class="sub-container">
+                <span class="heading">Full Stack</span>
+                <br><br />
+
+                <span class="course-name">Internship Cohort Program 3.0</span>
+                <p class="description">A full stack is a developer who works on both the client-side (front end) and
+                    server-side with..</p>
+                <div class="text-stack">
+                    <span class="tech">JAVA</span>
+                    <span class="tech">CSS</span>
+                    <span class="tech">HTML</span>
+                </div>
+                 <div class="project-duration">
+                   <div class="project-duration-sub-info">
+                    <img src="./images/calendar.svg" height="15px" class="calender-img"/>
+                    <span class="project-duration-info">March 2025-March 2026</span>
+                   </div>
+                    
+
+                    <div class=" project-duration-sub-info">
+                        <img src="./images/sarla-img.jpg" height="15px" class="user-img" />
+                        <span class="project-duration-info">Sarla Varpe</span>
+                    </div>
+
+                </div>
+                <hr class="hr-line">
+                <div class="additional">
+                    <div class="additional-info">
+                    <img src="./images/clap-img.svg" height="20px" style="margin-right: 5px;"/>
+                    <span style="margin-right: 5px;">123</span>
+                    <img src="./images/comment-img.svg" height="25px"  style="margin-right: 5px;"/>
+                    <span  style="margin-right: 10px;">4</span>
+                    <img src="./images/share-logo-img.svg" height="20px"  style="margin-right: 10px;"/>
+                    </div>
+
+                    <div class="seemore-info">
+                     See more ->
+                    </div>
+                </div>
+            </div>
+        </div>
+
+
+
+    </div>
+</body>
+
+</html>
